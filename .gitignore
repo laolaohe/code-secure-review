@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+__pycache__/
+
+# 评测原始数据待整理后再入库
+results/raw/
+*.local.md
